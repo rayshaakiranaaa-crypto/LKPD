@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pembelian_laptop</title>
+</head>
+<body>
+    <script>
+        // soal no 3 //
+        let kartupelajar = true
+        let hargalaptop = 6000000
+        let DPmemenuhi = true
+        let memilikijaminanortu = true
+
+        // if nenek nya //
+        if (kartupelajar==true){
+            console.log ("lanjut ke pemeriksaaan nilai transakasi")
+            // if ibunya //
+            if (hargalaptop>=5000000){
+                console.log ("pemeriksaan nilai transaksi anda berhasil, harus membayar DP minimal 30%")
+                // if anaknya //
+                if (DPmemenuhi==true){
+                    console.log ("DP terpenuhi, lanjut ke pemeriksaan jaminan")
+                    // if cucu nya //
+                    if (memilikijaminanortu==true){
+                    console.log ("selamat! cicilan anda di setujui")
+                    } else {
+                        console.log ("maaf cicilan anda di tolak")
+                    }
+                } else {
+                    console.log ("maaf cicilan anda di tolak")
+                }
+            } else {
+                console.log ("gagal di pemeriksaan nilai transaksi")
+            }
+        } else {
+            console.log ("maaf anda tidak bisa membeli laptop")
+        }
+    </script>
+</body>
+</html>

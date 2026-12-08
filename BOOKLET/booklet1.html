@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> peminjaman laptop </title>
+</head>
+<body>
+    <script>
+        // soal 
+        let jampeminjaman = Number (prompt ("masukan jam peminjam"))
+        let menitpeminjaman = Number (prompt (" masukan menit peminjaman"))
+        let nis = (prompt ("masukan nis"))
+        let nama = (prompt ("masukan nama"))
+        let rombel = (prompt ("masukan rombel"))
+        let jenislaptop = (prompt ("masukan jenis laptop"))
+        let jaminan = prompt ("Masukan jaminan (Kartu pelajar / BKP)")
+        let status = ''
+        let alasan = ''
+
+        if (jampeminjaman >= 8 && jampeminjaman <= 15 ){
+            if (nama !== '' && nis !== '' && rombel !== ''&& jenislaptop !=='' ){
+                if (jaminan == 'BKP' || jaminan == 'kartu pelajar'){
+                    status = 'di terima'
+                    alasan = 'terpenuhi'
+                } else {
+                    status = 'tidak di terima'
+                    alasan = 'tidak ada BKP atau kartu pelajar'
+                }
+            } else {
+                status = 'tidak di terima'
+                alasan = 'ada bagian yang tidak di isi'
+                } 
+            } else {
+                status = 'tidak diterima'
+                alasan = 'diluar jam peminjaman'
+            }
+        // }
+        alert('=====HASIL=====' + "\n" +
+            'alasan: ' + alasan + "\n" + 
+            'status: ' + status + "\n"
+        ) 
+
+        let jampeminjaman2 = Number (prompt ("masukan jam peminjam"))
+        let menitpeminjaman2 = Number (prompt (" masukan menit peminjaman"))
+        let nis2 = (prompt ("masukan nis"))
+        let nama2 = (prompt ("masukan nama"))
+        let rombel2 = (prompt ("masukan rombel"))
+        let jenislaptop2 = (prompt ("masukan jenis laptop"))
+        let jaminan2 = prompt ("Masukan jaminan (Kartu pelajar / BKP)")
+        let status2 = ''
+        let alasan2 = ''
+
+        if (jampeminjaman2 >= 8 && jampeminjaman2 <= 15 ){
+            if (nama2 !== '' && nis2 !== '' && rombel2 !== ''&& jenislaptop2 !=='' ){
+                if (jaminan2 == 'BKP' || jaminan2 == 'kartu pelajar'){
+                    status = 'di terima'
+                    alasan = 'terpenuhi'
+                } else {
+                    status2 = 'tidak di terima'
+                    alasan2 = 'tidak ada BKP atau kartu pelajar'
+                }
+            } else {
+                status2 = 'tidak di terima'
+                alasan2 = 'ada bagian yang tidak di isi'
+                } 
+            } else {
+                status2 = 'tidak diterima'
+                alasan2 = 'diluar jam peminjaman'
+            }
+        // }
+        alert('=====HASIL=====' + "\n" +
+            'alasan: ' + alasan + "\n" + 
+            'status: ' + status + "\n"
+        ) 
+    </script>
+</body>
+</html>

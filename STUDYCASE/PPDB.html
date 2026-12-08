@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>PPDBt</title>
+</head>
+<body>
+    <script>
+        // soal ppdbb //
+        let jalurrapot = 90;
+        let jalurprestasi = 85;
+        let numerasi = 85;
+        let tesjurusan = 80;
+        let tahunkedua = true
+        
+        // if neneknya //
+        if (jalurrapot>=85){ // parameter //
+            console.log ("selamat masuk jalur rapot")
+            // if ibunya //
+            if(numerasi>=75){
+                console.log ("lolos numerasi, lanjut tes jurusan")
+                // if anaknya //
+                if (tesjurusan >= 75){
+                    console.log ("Selamat masuk jurusan PPLG")
+                } else {
+                    console.log ("Mohon maaf tidak diterima di jurusan PPLG")
+                }
+
+            } else {
+                console.log ("gagal test numerasi, coba lagi!!")
+            }
+        } else if (jalurprestasi>75 && jalurprestasi<=85){
+            console.log ("selamat masuk jalur prestasi")
+            // if anaknya //
+            if (numerasi>=75){
+                console.log ("Lolos numerasi, lanjut tes jurusan")
+                if (tesjurusan >=75 ){
+                    console.log ("Selamat masuk jurusan PPLG")
+                } else {
+                    console.log ("Mohon maaf tidak diterima di jurusan PPLG")
+                } 
+            } else {
+                console.log ("gagal tes numerasi")
+            }
+        } else {
+            console.log ("mohon maaf anda belum di terima")
+            if (tahunkedua == true){
+                console.log ("silahkan coba lagi tahn kedua")
+            } else {
+                console.log ("tidak bisa coba tahun kedua")
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>penerimaan magang Software House</title>
+</head>
+<body>
+    <script>
+        // soal //
+        let nilaiprod = 90
+        let portofolioprojek = true
+        let nilaitescoding = 89
+        let luluswawancara = true
+
+        // if neneknya //
+        if (nilaiprod>=80){
+            console.log ("silahkan lanjut ke pengecekan portofolio")
+            // if ibunya //
+            if (portofolioprojek==true){
+                console.log ("siswa lulus pengecekan protofolio, silahkan lanjut tes coding")
+                // if anaknya //
+                if (nilaitescoding>=75){
+                    console.log ("siswa lulus tes coding, silahkan lanjut ke tahap wawancara")
+                    // if cucu nya //
+                    if (luluswawancara=true){
+                        console.log ("siswa diterima magang")
+                    }
+                } else {
+                    console.log ("siswa gagal dalam tes coding")
+                }
+            } else {
+                console.log ("siswa gagal dalam pengecekan portofolio")
+            }
+        } else {
+            console.log ("siswa gagal dalam seleksi awal")
+        }
+    </script>
+</body>
+</html>

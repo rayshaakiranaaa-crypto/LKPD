@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function juaraKelas() {
+    for (let i = 1; i <= 15; i++) {
+
+        let namra = prompt("Nama siswa:");
+        let mtk = Number(prompt("Nilai MTK:"));
+        let indo = Number(prompt("Nilai INDO:"));
+        let ing = Number(prompt("Nilai INGGRIS:"));
+        let dpk = Number(prompt("Nilai DPK:"));
+        let agama = Number(prompt("Nilai AGAMA:"));
+        let hadir = Number(prompt("Kehadiran (%):"));
+
+        let total = mtk + indo + ing + dpk + agama;
+
+        if (total >= 475 && hadir == 100) {
+            alert(nama + " Juara Kelas");
+        } else {
+            alert(nama + " Tidak Juara");
+        }
+    } 
+}
+        try{
+            juaraKelas();
+        } catch(err) {
+            alert("code error \n" + err.name + " " + err.message)
+        }
+    </script>
+</body>
+</html>

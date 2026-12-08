@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let hari = Number (prompt ("masukan nomer hari"));
+        let rolelogin = String (prompt ("Masukan Role Login"));
+        let kodejurusan = String (prompt ("masukan jurusan"));
+        let tarifparkir = String (prompt("masukan jenis kendaraaan"));
+        let bulan = String (prompt ("masukan bulan"))
+        let januari = 0
+        let februari = 0
+        let maret = 0
+        let april = 0
+        let mei = 0
+        let juni = 0
+        let juli = 0
+        let agustus = 0
+        let september = 0
+        let oktober = 0
+        let november = 0
+        let desember = 0
+        
+        switch (hari){
+            case 1 :
+                hari = ("Senin")
+                break
+            case 2 :
+                hari = ("Selasa");
+                break;
+            case 3 :
+                hari = ("Rabu");
+                break;
+            case 4 :
+                hari = ("Kamis");
+                break;
+            case 5 :
+                hari = ("Jumat");
+                break;
+            case 6 :
+                hari = ("Sabtu");
+                break;
+            case 7 :
+                hari = ("Minggu");
+                break;
+            default :
+                hari = ("Hari Tidak Valid")
+        }
+        switch (rolelogin){
+            case "Admin" :
+                rolelogin = ("Masukan Dashboard");
+                break;
+            case "Guru" :
+                rolelogin = ("Masukan Dashboard");
+                break;
+            case "Siswa" :
+                rolelogin = ("Masukan Dashboard");
+                break;
+            default :
+                rolelogin = ("Role tidak dikenal");
+        }
+        switch (kodejurusan){
+            case "PPLG" :
+                kodejurusan = ("Pengembangan Perangkat Lunak dan Gim");
+                break;
+            case "TJKT" :
+                kodejurusan = ("Teknik Jaringan Komputer dan Telekomunikasi");
+                break;
+            case "DKV" :
+                kodejurusan = ("Desain Komunikasi Visual");
+                break;
+            default :
+                kodejurusan = ("Kode Salah");
+        }
+        switch (tarifparkir){
+            case "sepeda" :
+                tarifparkir = 1000;
+                break;
+            case "motor" :
+                tarifparkir = 2000
+                break;
+            case "mobil" :
+                tarifparkir = 5000
+                break;
+            default :
+                alert ("Kendaraan Tidak dikenal")
+        }
+        switch (haridalambulan) {
+            case "januari" :
+                haridalambulan = ("31")
+            case (februari) :
+                haridalambulan = ("28")
+            case (maret) :
+                haridalambulan = ("31")
+            case (april) :
+                haridalambulan = ("30")
+            case (mei) :
+                haridalambulan = ("31")
+            case (juni) :
+                haridalambulan = ("31")
+            case (juli) :
+                haridalambulan = ("30")
+            case (agustus) :
+                haridalambulan = ("31")
+            case (september) :
+                haridalambulan = ("31")
+            case (oktober) :
+                haridalambulan = ("31")
+            case (november) :
+                haridalambulan = ("30")
+            case (desember) :
+                haridalambulan = ("31")
+                break;
+        }
+
+        alert ("=====STUDY CASE=====" + "\n" +
+                (" Nama hari : ") + hari + "\n" +
+                (" Role login : ") + rolelogin + "\n" +
+                (" kode jurusan : ") + kodejurusan + "\n" +
+                (" tarif parkir : ") + tarifparkir + "\n" +
+                (" hari dalam bulan : ") + haridalambulan + "\n"
+        ) 
+
+    </script>   
+</body>
+</html>

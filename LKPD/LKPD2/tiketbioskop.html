@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>tiket bioskop</title>
+</head>
+<body>
+    <script>
+        try {
+       // switch case 1, kode film, dan harga //
+       let kodefilm = Number (prompt (" masukan kode film"))
+       let namafilm = 0
+       let hargafilm = 0
+       let kodestudio = 0
+       let studio = 0  
+       let biayatambahan = 0
+       let metodepembayaran = 0
+       let admin = 0
+       let diskontambahan  = 0
+    
+       switch (kodefilm){
+        case 1 :
+            namafilm = "petualangan galaksi";
+            hargafilm = 35000;
+            break;
+        case 2 :
+            namafilm = "misteri malam";
+            hargafilm = 40000
+            break;
+        case 3 :
+            namafilm = "pahlawan nusantara"
+            hargafilm = 30000
+            break;
+        case 4 :
+            namafilm = "Dunia Fantasi"
+            hargafilm = 45000
+            break;
+       }
+
+       // switch case 2, kode, studio, biaya tambahan //
+       switch (kodestudio){
+        case 1 :
+            studio = "regular";
+            biayatambahan = 0;
+            break;
+        case 2 :
+            studio = "premium";
+            biayatambahan = 20000;
+            break;
+        case 3 :
+            studio = "VIP";
+            biayatambahan = 40000;
+            break;
+       }
+
+       // switch case 3, metode pembayaran //
+        switch (metodepembayaran){
+            case "E-wallet" :
+                admin = 1000;
+                break;
+            case "Transfer" :
+                admin = 2500;
+                break;
+            case "kredit" :
+                admin = 5000;
+                break;
+                default :
+                admin = 0
+        }
+       // if else member  dan jumlah tiket//
+        if (member === "Gold" && jumlahtiket > 5){
+            diskon = 0.1;
+        } else {
+            diskon = 0;
+        }
+        // hitung total harga tiket
+        let totalhargatiket = jumlahtiket * hargafilm;
+       // proses diskon //
+       let totaldiskon = totalhargatiket - diskon;
+    //    kondisi total diatas 300000//
+        if (totaldiskon > 300000) {
+            diskontambahan = totaldiskon + 25000
+        } else {
+            diskontambahan = 0
+        }
+       // proses admin metode pembayaran //
+        let biayalayanan = jumlahtiket * 3000
+       // proses total akhir //
+        let totalstrukakhir = totaldiskon + diskontambahan + biayalayanan;
+
+        alert ("")
+
+    </script>
+</body>
+</html>
